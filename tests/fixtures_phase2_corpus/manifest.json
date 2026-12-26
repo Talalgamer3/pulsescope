@@ -1,0 +1,52 @@
+[
+  {
+    "file": "winner_calm_capcut_hdr.mp4",
+    "bucket": "A_WINNER",
+    "is_calm_talking_head": true,
+    "actual_apv_pct": 88.0,
+    "injected_defects": []
+  },
+  {
+    "file": "winner_calm_shorts_audio.mp4",
+    "bucket": "A_WINNER",
+    "is_calm_talking_head": true,
+    "actual_apv_pct": 84.0,
+    "injected_defects": []
+  },
+  {
+    "file": "flop_shaky_throat_clearing.mp4",
+    "bucket": "B_FLOP",
+    "is_calm_talking_head": false,
+    "actual_apv_pct": 22.0,
+    "injected_defects": []
+  },
+  {
+    "file": "flop_fast_cut_vacuum.mp4",
+    "bucket": "B_FLOP",
+    "is_calm_talking_head": false,
+    "actual_apv_pct": 28.0,
+    "injected_defects": []
+  },
+  {
+    "file": "sabotaged_hdr_vfr_endslate.mp4",
+    "bucket": "C_SABOTAGED",
+    "is_calm_talking_head": false,
+    "actual_apv_pct": null,
+    "injected_defects": [
+      "CAPCUT_SMART_HDR_TRAP",
+      "VARIABLE_FRAMERATE_DRIFT",
+      "CAPCUT_END_SLATE_DETECTED"
+    ]
+  },
+  {
+    "file": "sabotaged_occluded_quiet_deadair.mp4",
+    "bucket": "C_SABOTAGED",
+    "is_calm_talking_head": false,
+    "actual_apv_pct": null,
+    "injected_defects": [
+      "SAFEZONE_CAPTION_OCCLUSION",
+      "AUDIO_TOO_QUIET",
+      "INTRO_DEAD_AIR"
+    ]
+  }
+]

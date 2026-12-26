@@ -1,0 +1,10 @@
+marker_index,capcut_tc_in,capcut_tc_out,severity,layer,code,short_instruction
+1,00:00:00,00:20:21,HIGH,layer1_hygiene,AUDIO_TOO_QUIET,Audio Mix Too Quiet for Mobile Feed — In CapCut: Select Main Clip -> Audio -> Basic -> check 'Loudness normalization' (targets ~-14 LUFS) and raise Voice Volume if needed.
+2,00:00:00,00:20:21,HIGH,layer1_hygiene,VOCAL_DROWNED_BY_BGM,Background Music Masking Vocal Presence — In CapCut: Click Music Track -> lower Volume to -16 dB to -20 dB; on Main Voice Track -> enable 'Enhance voice' (30–40%).
+3,00:03:15,00:16:16,HIGH,layer3_cognitive,MIDDLE_TENSION_SAG,"Middle Retention Sag (>9s Without Re-Hook) — In CapCut: Add a pattern-interrupt B-roll overlay, punch-in zoom, or tighten exposition to hit your next tension pivot within 6–8 seconds."
+4,00:03:16,00:04:12,HIGH,layer2_sensory,MID_CLIP_DEAD_AIR,"Mid-Clip Audio Dead-Air Gap — In CapCut: Split at 00:03:16 (Ctrl+B) and 00:04:12 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words)."
+5,00:08:08,00:09:06,HIGH,layer2_sensory,MID_CLIP_DEAD_AIR,"Mid-Clip Audio Dead-Air Gap — In CapCut: Split at 00:08:08 (Ctrl+B) and 00:09:06 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words)."
+6,00:12:10,00:13:04,HIGH,layer2_sensory,MID_CLIP_DEAD_AIR,"Mid-Clip Audio Dead-Air Gap — In CapCut: Split at 00:12:10 (Ctrl+B) and 00:13:04 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words)."
+7,00:14:15,00:14:27,HIGH,layer2_sensory,MID_CLIP_DEAD_AIR,"Mid-Clip Audio Dead-Air Gap — In CapCut: Split at 00:14:15 (Ctrl+B) and 00:14:27 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words)."
+8,00:17:22,00:18:15,HIGH,layer2_sensory,MID_CLIP_DEAD_AIR,"Mid-Clip Audio Dead-Air Gap — In CapCut: Split at 00:17:22 (Ctrl+B) and 00:18:15 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words)."
+9,00:09:14,00:09:27,INFO,layer3_cognitive,DRAMATIC_MICRO_PAUSE,Deliberate Rhetorical Micro-Pause Detected — Keep this dramatic beat — do NOT auto-trim this pause in CapCut.

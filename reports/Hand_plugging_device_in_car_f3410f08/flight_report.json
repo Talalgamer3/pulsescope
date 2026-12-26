@@ -1,0 +1,1290 @@
+{
+  "schema_version": "2.0.0-offline",
+  "input_meta": {
+    "filename": "Hand_plugging_device_in_car_f3410f08.mp4",
+    "duration_sec": 12.032,
+    "width": 720,
+    "height": 1280,
+    "fps": 24.0,
+    "is_vfr": false,
+    "codec": "h264",
+    "color_primaries": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "bitrate_mbps": 2.52,
+    "platform_preset": "tiktok"
+  },
+  "content_archetype": "CAPCUT_TEXT_SLIDESHOW",
+  "hygiene_clearance": {
+    "status": "FAIL",
+    "score": 0,
+    "summary": "7 technical/UI hygiene issue(s) flagged."
+  },
+  "cohort_clearance": {
+    "status": "WARN",
+    "score": 57,
+    "summary": "0–5s inferred seed cohort topics: ten."
+  },
+  "retention_clearance": {
+    "status": "WARN",
+    "score": 54,
+    "summary": "Archetype=CAPCUT_TEXT_SLIDESHOW | Hook=26, Prosody=50, Narrative=54, MeanCLI=0.0."
+  },
+  "layer1_hygiene": {
+    "status": "FAIL",
+    "score": 0,
+    "audio_metrics": {
+      "has_audio": true,
+      "integrated_lufs": -25.3,
+      "true_peak_dbtp": 0.1,
+      "lra_lu": 6.2,
+      "speech_to_bgm_snr_db": -2.34
+    },
+    "safezone_summary": {
+      "preset": "tiktok",
+      "caption_collision_count": 3,
+      "face_collision_count": 0,
+      "capcut_end_slate_detected": false,
+      "watermark_detected": false,
+      "trailing_defect_sec": 0.0,
+      "loop_continuity_score": 85.0,
+      "face_presence_ratio": 1.0,
+      "ocr_coverage_ratio": 1.0
+    },
+    "ocr_timeline": [
+      {
+        "time_sec": 0.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.2167,
+          0.8141,
+          0.4917,
+          0.8562
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 0.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1667,
+          0.7609,
+          0.3306,
+          0.7937
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 0.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.2031,
+          0.3333,
+          0.2313
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 0.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.8016,
+          0.1111,
+          0.825
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 0.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1639,
+          0.7609,
+          0.3278,
+          0.7937
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 0.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1444,
+          0.2016,
+          0.3306,
+          0.2297
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 1.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.8,
+          0.1056,
+          0.825
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 1.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1583,
+          0.7594,
+          0.325,
+          0.7937
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 1.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.825,
+          0.4344,
+          1.0,
+          0.4625
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 1.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1417,
+          0.1969,
+          0.3278,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 1.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1611,
+          0.7594,
+          0.3278,
+          0.7922
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 1.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.8333,
+          0.4375,
+          1.0,
+          0.4641
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 1.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1444,
+          0.1984,
+          0.3306,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7984,
+          0.1111,
+          0.8219
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 2.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1611,
+          0.7578,
+          0.3278,
+          0.7906
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1969,
+          0.3333,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.2167,
+          0.8094,
+          0.4889,
+          0.8531
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 2.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7969,
+          0.1111,
+          0.8203
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 2.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1639,
+          0.7562,
+          0.3278,
+          0.7891
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1953,
+          0.3361,
+          0.2234
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 3.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0639,
+          0.8547,
+          0.1694,
+          0.8703
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 3.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.2194,
+          0.8078,
+          0.4917,
+          0.85
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 3.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1667,
+          0.7547,
+          0.3333,
+          0.7859
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 3.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1528,
+          0.1922,
+          0.3389,
+          0.2203
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 3.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.2222,
+          0.8063,
+          0.4944,
+          0.8484
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 3.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.2028,
+          0.7531,
+          0.3333,
+          0.7781
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 3.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1528,
+          0.1906,
+          0.3389,
+          0.2188
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 4.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1844,
+          0.3361,
+          0.2141
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 4.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7891,
+          0.1111,
+          0.8141
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 4.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1875,
+          0.3361,
+          0.2094
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 5.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1797,
+          0.3361,
+          0.2078
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 5.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1781,
+          0.3389,
+          0.2078
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 6.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1766,
+          0.3389,
+          0.2062
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 6.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1844,
+          0.3444,
+          0.2094
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 7.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7937,
+          0.1083,
+          0.8187
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 7.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.8389,
+          0.4328,
+          1.0,
+          0.4578
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 7.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7984,
+          0.1111,
+          0.8219
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 7.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.8472,
+          0.4422,
+          1.0,
+          0.4641
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 8.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1528,
+          0.7562,
+          0.3306,
+          0.7922
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 8.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.8417,
+          0.4406,
+          1.0,
+          0.4641
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 8.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1969,
+          0.3333,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 8.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1953,
+          0.3361,
+          0.2234
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 9.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1694,
+          0.7547,
+          0.3361,
+          0.7875
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 9.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1556,
+          0.1969,
+          0.3389,
+          0.2234
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 9.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7969,
+          0.1139,
+          0.8203
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 9.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1667,
+          0.7562,
+          0.3333,
+          0.7891
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 9.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.8333,
+          0.4344,
+          1.0,
+          0.4641
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 9.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.15,
+          0.1969,
+          0.3361,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 10.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.7984,
+          0.1111,
+          0.8219
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 10.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1639,
+          0.7578,
+          0.3306,
+          0.7906
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 10.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1969,
+          0.3333,
+          0.225
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 10.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1984,
+          0.3333,
+          0.2266
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 11.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.8,
+          0.1083,
+          0.8234
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 11.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1984,
+          0.3333,
+          0.2266
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 11.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0,
+          0.8,
+          0.1083,
+          0.825
+        ],
+        "in_safe_zone": false
+      },
+      {
+        "time_sec": 11.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.1472,
+          0.1984,
+          0.3333,
+          0.2266
+        ],
+        "in_safe_zone": true
+      }
+    ]
+  },
+  "layer2_sensory": {
+    "cuts_per_minute": 0.0,
+    "shot_cuts": [],
+    "dead_air_spans": [],
+    "cut_audio_sync_score": 100.0,
+    "mean_subject_motion": 0.373,
+    "mean_camera_shake": 0.0,
+    "timeseries_1s": [
+      {
+        "sec": 0,
+        "subject_motion": 2.914,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.143,
+        "cut_count": 0,
+        "rms_dbfs": -43.69,
+        "spectral_flux": 0.109
+      },
+      {
+        "sec": 1,
+        "subject_motion": 0.272,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -32.53,
+        "spectral_flux": 0.433
+      },
+      {
+        "sec": 2,
+        "subject_motion": 0.232,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -34.35,
+        "spectral_flux": 0.085
+      },
+      {
+        "sec": 3,
+        "subject_motion": 0.146,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -34.75,
+        "spectral_flux": 0.105
+      },
+      {
+        "sec": 4,
+        "subject_motion": 0.185,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.2,
+        "cut_count": 0,
+        "rms_dbfs": -28.22,
+        "spectral_flux": 0.073
+      },
+      {
+        "sec": 5,
+        "subject_motion": 0.182,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.196,
+        "cut_count": 0,
+        "rms_dbfs": -29.26,
+        "spectral_flux": 0.145
+      },
+      {
+        "sec": 6,
+        "subject_motion": 0.145,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -31.42,
+        "spectral_flux": 0.113
+      },
+      {
+        "sec": 7,
+        "subject_motion": 0.155,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -30.48,
+        "spectral_flux": 0.147
+      },
+      {
+        "sec": 8,
+        "subject_motion": 0.157,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -33.29,
+        "spectral_flux": 0.353
+      },
+      {
+        "sec": 9,
+        "subject_motion": 0.165,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -29.51,
+        "spectral_flux": 0.505
+      },
+      {
+        "sec": 10,
+        "subject_motion": 0.164,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -30.68,
+        "spectral_flux": 0.534
+      },
+      {
+        "sec": 11,
+        "subject_motion": 0.126,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -32.14,
+        "spectral_flux": 0.24
+      },
+      {
+        "sec": 12,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -35.97,
+        "spectral_flux": 0.065
+      }
+    ]
+  },
+  "layer3_cognitive": {
+    "asr": {
+      "engine": "windows_sapi5_offline:en-US",
+      "is_speech_driven": false,
+      "word_count": 1,
+      "speech_coverage_ratio": 0.034,
+      "mean_wpm": 0.0,
+      "speech_onset_sec": null,
+      "transcript_text": "ten",
+      "words": [
+        {
+          "word": "ten",
+          "start_sec": 1.0,
+          "end_sec": 1.41,
+          "confidence": 0.279
+        }
+      ]
+    },
+    "prosody": {
+      "voiced_frame_ratio": 0.0,
+      "median_f0_hz": null,
+      "pitch_std_semitones": 0.0,
+      "prosody_score": 50.0,
+      "expressiveness_label": "NON_SPEECH",
+      "rhetorical_pauses": []
+    },
+    "cognitive_load": {
+      "mean_cli": 0.0,
+      "peak_cli": 0.0,
+      "overload_seconds": 0,
+      "max_words_on_screen": 0,
+      "mean_asr_ocr_sync": 1.0,
+      "windows_1s": [
+        {
+          "sec": 0,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 1,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 2,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 3,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 4,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 5,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 6,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 7,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 8,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 9,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 10,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 11,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 12,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        }
+      ]
+    },
+    "narrative": {
+      "cohort_status": "WARN",
+      "cohort_score": 57,
+      "inferred_3s_cohort_topics": [
+        "ten"
+      ],
+      "domain_token_count_0_5s": 1,
+      "hook_score": 26.0,
+      "hook_patterns_matched": [],
+      "throat_clearing_detected": false,
+      "escalation_score": 54.0,
+      "pivot_timestamps": [],
+      "open_loops": [],
+      "premature_payoff_detected": false,
+      "share_triggers": [],
+      "save_triggers": []
+    }
+  },
+  "retention_risk_curve_1s": [
+    {
+      "sec": 0,
+      "capcut_tc": "00:00:00",
+      "risk_score": 62.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 1,
+      "capcut_tc": "00:01:00",
+      "risk_score": 62.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 2,
+      "capcut_tc": "00:02:00",
+      "risk_score": 62.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 3,
+      "capcut_tc": "00:03:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 4,
+      "capcut_tc": "00:04:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 5,
+      "capcut_tc": "00:05:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 6,
+      "capcut_tc": "00:06:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 7,
+      "capcut_tc": "00:07:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 8,
+      "capcut_tc": "00:08:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 9,
+      "capcut_tc": "00:09:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 10,
+      "capcut_tc": "00:10:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 11,
+      "capcut_tc": "00:11:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    },
+    {
+      "sec": 12,
+      "capcut_tc": "00:12:00",
+      "risk_score": 34.0,
+      "dominant_factor": "safezone_occlusion"
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "SAFEZONE_CAPTION_OCCLUSION",
+      "layer": "layer1_hygiene",
+      "severity": "CRITICAL",
+      "title": "Burned-In Caption Covered by Platform UI",
+      "detail": "Caption '[VISUAL_TEXT]' is 100% outside the 'tiktok' safe zone (collides with bottom caption/Shop drawer).",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:05:00",
+      "capcut_action_recipe": "In CapCut: Click Caption Track -> Text -> Basic -> check 'Apply to all' -> drag text UP above the bottom quarter (set Position Y between -350 and -550 on a 1080x1920 canvas, keeping left/right clear of icons).",
+      "metrics": {
+        "sample_text": "[VISUAL_TEXT]",
+        "bbox_norm": [
+          0.2167,
+          0.8141,
+          0.4917,
+          0.8562
+        ],
+        "occluded_fraction": 1.0,
+        "preset": "tiktok"
+      }
+    },
+    {
+      "code": "AUDIO_TOO_QUIET",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Audio Mix Too Quiet for Mobile Feed",
+      "detail": "Integrated loudness is -25.3 LUFS (target -14.0 LUFS; warning < -17.5 LUFS). Quiet clips sound weak compared to neighboring videos on phone speakers.",
+      "start_sec": 0.0,
+      "end_sec": 12.032,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut: Select Main Clip -> Audio -> Basic -> check 'Loudness normalization' (targets ~-14 LUFS) and raise Voice Volume if needed.",
+      "metrics": {
+        "integrated_lufs": -25.3,
+        "target_lufs": -14.0
+      }
+    },
+    {
+      "code": "TRUE_PEAK_CLIPPING",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Audio True-Peak Clipping Risk",
+      "detail": "True peak hits 0.10 dBTP (ceiling -1.0 dBTP). Peaks above -0.8 dBTP cause harsh inter-sample distortion after AAC/Opus mobile compression.",
+      "start_sec": 0.0,
+      "end_sec": 12.032,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut: Lower peak SFX and voice clips by 2 dB (Audio -> Basic -> Volume) or turn ON 'Loudness normalization'.",
+      "metrics": {
+        "true_peak_dbtp": 0.1,
+        "ceiling_dbtp": -1.0
+      }
+    },
+    {
+      "code": "VOCAL_DROWNED_BY_BGM",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Background Music Masking Vocal Presence",
+      "detail": "Speech-band (300–3400 Hz) prominence is -2.3 dB (< +3.5 dB). Heavy bass or loud music beds muddy speech on phone speakers.",
+      "start_sec": 0.0,
+      "end_sec": 12.032,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut: Click Music Track -> lower Volume to -16 dB to -20 dB; on Main Voice Track -> enable 'Enhance voice' (30–40%).",
+      "metrics": {
+        "speech_to_bgm_snr_db": -2.34
+      }
+    },
+    {
+      "code": "WEAK_CURIOSITY_HOOK",
+      "layer": "layer3_cognitive",
+      "severity": "HIGH",
+      "title": "Low Curiosity-Gap Tension in 0–3.5s Hook",
+      "detail": "Hook score is 26.0/100 with no strong open-loop or concrete stakes established in the opening 3.5 seconds.",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:03:12",
+      "capcut_action_recipe": "In CapCut: Open with a specific curiosity gap or contrarian claim (e.g., 'Stop doing [X] — this 1 setting fixes [Y]') paired with bold safe-zone text.",
+      "metrics": {
+        "hook_score": 26.0,
+        "matched_patterns": []
+      }
+    },
+    {
+      "code": "SAFEZONE_CAPTION_OCCLUSION",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Burned-In Caption Covered by Platform UI",
+      "detail": "Caption '[VISUAL_TEXT]' is 100% outside the 'tiktok' safe zone (collides with bottom caption/Shop drawer).",
+      "start_sec": 7.0,
+      "end_sec": 8.5,
+      "capcut_tc_in": "00:07:00",
+      "capcut_tc_out": "00:08:12",
+      "capcut_action_recipe": "In CapCut: Click Caption Track -> Text -> Basic -> check 'Apply to all' -> drag text UP above the bottom quarter (set Position Y between -350 and -550 on a 1080x1920 canvas, keeping left/right clear of icons).",
+      "metrics": {
+        "sample_text": "[VISUAL_TEXT]",
+        "bbox_norm": [
+          0.0,
+          0.7937,
+          0.1083,
+          0.8187
+        ],
+        "occluded_fraction": 1.0,
+        "preset": "tiktok"
+      }
+    },
+    {
+      "code": "SAFEZONE_CAPTION_OCCLUSION",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Burned-In Caption Covered by Platform UI",
+      "detail": "Caption '[VISUAL_TEXT]' is 100% outside the 'tiktok' safe zone (collides with bottom caption/Shop drawer).",
+      "start_sec": 9.5,
+      "end_sec": 12.0,
+      "capcut_tc_in": "00:09:12",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut: Click Caption Track -> Text -> Basic -> check 'Apply to all' -> drag text UP above the bottom quarter (set Position Y between -350 and -550 on a 1080x1920 canvas, keeping left/right clear of icons).",
+      "metrics": {
+        "sample_text": "[VISUAL_TEXT]",
+        "bbox_norm": [
+          0.0,
+          0.7969,
+          0.1139,
+          0.8203
+        ],
+        "occluded_fraction": 1.0,
+        "preset": "tiktok"
+      }
+    },
+    {
+      "code": "COHORT_DELAYED_TOPIC_SIGNAL",
+      "layer": "layer3_cognitive",
+      "severity": "WARN",
+      "title": "Delayed or Weak 0–3s Topic Indexing Signal",
+      "detail": "Only 1 niche keyword(s) detected in 0–5s (['ten']). Thin topical cues slow interest-graph matching in the 200-view test cohort.",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:05:00",
+      "capcut_action_recipe": "In CapCut at 00:00:00: Add a clear 3–5 word topic headline inside the safe zone naming your exact subject (e.g., 'CapCut Reels Export Fix').",
+      "metrics": {
+        "inferred_topics": [
+          "ten"
+        ],
+        "domain_tokens_0_5s": 1
+      }
+    },
+    {
+      "code": "LOW_RESOLUTION_SOFT",
+      "layer": "layer1_hygiene",
+      "severity": "WARN",
+      "title": "Below 1080p Export Resolution",
+      "detail": "Video resolution is 720x1280 (below native 1080x1920 vertical standard), producing visibly soft text and faces on modern OLED phones.",
+      "start_sec": 0.0,
+      "end_sec": 12.032,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut Export dialog: Change Resolution from 720p/480p to '1080p'.",
+      "metrics": {
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "code": "MISSING_SHARE_OR_SAVE_TRIGGER",
+      "layer": "layer3_cognitive",
+      "severity": "WARN",
+      "title": "No Clear Save or Share Expansion Trigger Detected",
+      "detail": "Passing retention clears the 200-view tier, but scaling to 50k+ requires either saveable reference density (steps/numbers/settings) or a shareable stance.",
+      "start_sec": 0.0,
+      "end_sec": 12.032,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:12:00",
+      "capcut_action_recipe": "In CapCut: Overlay a compact numbered checklist/spec card viewers want to Save, or sharpen your takeaway into a bold, DM-worthy stance.",
+      "metrics": {}
+    }
+  ],
+  "runtime_telemetry": {
+    "wall_time_sec": 12.211,
+    "peak_rss_mb": 118.16
+  }
+}

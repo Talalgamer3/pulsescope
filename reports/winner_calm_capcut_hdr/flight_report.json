@@ -1,0 +1,1250 @@
+{
+  "schema_version": "2.0.0-offline",
+  "input_meta": {
+    "filename": "winner_calm_capcut_hdr.mp4",
+    "duration_sec": 20.701,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "is_vfr": false,
+    "codec": "h264",
+    "color_primaries": "unknown",
+    "color_transfer": "unknown",
+    "bitrate_mbps": 0.03,
+    "platform_preset": "universal_capcut"
+  },
+  "content_archetype": "TALKING_HEAD_STORY",
+  "hygiene_clearance": {
+    "status": "WARN",
+    "score": 70,
+    "summary": "2 technical/UI hygiene issue(s) flagged."
+  },
+  "cohort_clearance": {
+    "status": "PASS",
+    "score": 100,
+    "summary": "0–5s inferred seed cohort topics: cap, cut, smart."
+  },
+  "retention_clearance": {
+    "status": "PASS",
+    "score": 80,
+    "summary": "Archetype=TALKING_HEAD_STORY | Hook=62, Prosody=89, Narrative=60, MeanCLI=10.5."
+  },
+  "layer1_hygiene": {
+    "status": "WARN",
+    "score": 70,
+    "audio_metrics": {
+      "has_audio": true,
+      "integrated_lufs": -18.2,
+      "true_peak_dbtp": -2.1,
+      "lra_lu": 3.1,
+      "speech_to_bgm_snr_db": -0.75
+    },
+    "safezone_summary": {
+      "preset": "universal_capcut",
+      "caption_collision_count": 0,
+      "face_collision_count": 0,
+      "capcut_end_slate_detected": false,
+      "watermark_detected": false,
+      "trailing_defect_sec": 0.0,
+      "loop_continuity_score": 84.4,
+      "face_presence_ratio": 0.0,
+      "ocr_coverage_ratio": 0.146
+    },
+    "ocr_timeline": [
+      {
+        "time_sec": 0.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 0.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 1.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 1.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.0,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      },
+      {
+        "time_sec": 2.5,
+        "text": "[VISUAL_TEXT]",
+        "word_count": 0,
+        "bbox_norm": [
+          0.0722,
+          0.1719,
+          0.9278,
+          0.2562
+        ],
+        "in_safe_zone": true
+      }
+    ]
+  },
+  "layer2_sensory": {
+    "cuts_per_minute": 0.0,
+    "shot_cuts": [],
+    "dead_air_spans": [
+      {
+        "start_sec": 3.55,
+        "end_sec": 4.4,
+        "duration_sec": 0.85,
+        "capcut_tc_in": "00:03:16",
+        "capcut_tc_out": "00:04:12",
+        "is_intro": false
+      },
+      {
+        "start_sec": 8.275,
+        "end_sec": 9.2,
+        "duration_sec": 0.925,
+        "capcut_tc_in": "00:08:08",
+        "capcut_tc_out": "00:09:06",
+        "is_intro": false
+      },
+      {
+        "start_sec": 9.475,
+        "end_sec": 9.925,
+        "duration_sec": 0.45,
+        "capcut_tc_in": "00:09:14",
+        "capcut_tc_out": "00:09:27",
+        "is_intro": false
+      },
+      {
+        "start_sec": 12.35,
+        "end_sec": 13.15,
+        "duration_sec": 0.8,
+        "capcut_tc_in": "00:12:10",
+        "capcut_tc_out": "00:13:04",
+        "is_intro": false
+      },
+      {
+        "start_sec": 14.5,
+        "end_sec": 14.9,
+        "duration_sec": 0.4,
+        "capcut_tc_in": "00:14:15",
+        "capcut_tc_out": "00:14:27",
+        "is_intro": false
+      },
+      {
+        "start_sec": 17.75,
+        "end_sec": 18.525,
+        "duration_sec": 0.775,
+        "capcut_tc_in": "00:17:22",
+        "capcut_tc_out": "00:18:15",
+        "is_intro": false
+      }
+    ],
+    "cut_audio_sync_score": 100.0,
+    "mean_subject_motion": 0.0,
+    "mean_camera_shake": 0.0,
+    "timeseries_1s": [
+      {
+        "sec": 0,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -25.04,
+        "spectral_flux": 0.416
+      },
+      {
+        "sec": 1,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -21.14,
+        "spectral_flux": 0.427
+      },
+      {
+        "sec": 2,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -18.49,
+        "spectral_flux": 0.42
+      },
+      {
+        "sec": 3,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -60.13,
+        "spectral_flux": 0.132
+      },
+      {
+        "sec": 4,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -53.28,
+        "spectral_flux": 0.246
+      },
+      {
+        "sec": 5,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -25.91,
+        "spectral_flux": 0.346
+      },
+      {
+        "sec": 6,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -23.5,
+        "spectral_flux": 0.434
+      },
+      {
+        "sec": 7,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -20.78,
+        "spectral_flux": 0.31
+      },
+      {
+        "sec": 8,
+        "subject_motion": 0.001,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -88.83,
+        "spectral_flux": 0.065
+      },
+      {
+        "sec": 9,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -62.87,
+        "spectral_flux": 0.17
+      },
+      {
+        "sec": 10,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -22.72,
+        "spectral_flux": 0.441
+      },
+      {
+        "sec": 11,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -19.33,
+        "spectral_flux": 0.406
+      },
+      {
+        "sec": 12,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -81.23,
+        "spectral_flux": 0.089
+      },
+      {
+        "sec": 13,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -33.44,
+        "spectral_flux": 0.315
+      },
+      {
+        "sec": 14,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -55.69,
+        "spectral_flux": 0.291
+      },
+      {
+        "sec": 15,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -16.41,
+        "spectral_flux": 0.335
+      },
+      {
+        "sec": 16,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -21.03,
+        "spectral_flux": 0.403
+      },
+      {
+        "sec": 17,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -41.56,
+        "spectral_flux": 0.31
+      },
+      {
+        "sec": 18,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -70.34,
+        "spectral_flux": 0.209
+      },
+      {
+        "sec": 19,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -22.38,
+        "spectral_flux": 0.367
+      },
+      {
+        "sec": 20,
+        "subject_motion": 0.0,
+        "camera_shake": 0.0,
+        "controlled_zoom": 0.0,
+        "cut_count": 0,
+        "rms_dbfs": -38.85,
+        "spectral_flux": 0.284
+      }
+    ]
+  },
+  "layer3_cognitive": {
+    "asr": {
+      "engine": "windows_sapi5_offline:en-US",
+      "is_speech_driven": true,
+      "word_count": 57,
+      "speech_coverage_ratio": 0.87,
+      "mean_wpm": 190.0,
+      "speech_onset_sec": 0.0,
+      "transcript_text": "stop using cap cut smart HT are on Ins to young rom reels here are three exports settings that double sharpness in one zero eight zero P. first switch your color space to wreck seven hundred and nine here is the real catch turning loudness normalization on prevents clipping distortion say this checklist before your next export",
+      "words": [
+        {
+          "word": "stop",
+          "start_sec": 0.0,
+          "end_sec": 0.326,
+          "confidence": 0.364
+        },
+        {
+          "word": "using",
+          "start_sec": 0.326,
+          "end_sec": 0.734,
+          "confidence": 0.364
+        },
+        {
+          "word": "cap",
+          "start_sec": 0.734,
+          "end_sec": 0.979,
+          "confidence": 0.364
+        },
+        {
+          "word": "cut",
+          "start_sec": 0.979,
+          "end_sec": 1.223,
+          "confidence": 0.364
+        },
+        {
+          "word": "smart",
+          "start_sec": 1.223,
+          "end_sec": 1.631,
+          "confidence": 0.364
+        },
+        {
+          "word": "HT",
+          "start_sec": 1.631,
+          "end_sec": 1.794,
+          "confidence": 0.364
+        },
+        {
+          "word": "are",
+          "start_sec": 1.794,
+          "end_sec": 2.039,
+          "confidence": 0.364
+        },
+        {
+          "word": "on",
+          "start_sec": 2.039,
+          "end_sec": 2.202,
+          "confidence": 0.364
+        },
+        {
+          "word": "Ins",
+          "start_sec": 2.202,
+          "end_sec": 2.447,
+          "confidence": 0.364
+        },
+        {
+          "word": "to",
+          "start_sec": 2.447,
+          "end_sec": 2.61,
+          "confidence": 0.364
+        },
+        {
+          "word": "young",
+          "start_sec": 2.61,
+          "end_sec": 3.018,
+          "confidence": 0.364
+        },
+        {
+          "word": "rom",
+          "start_sec": 3.018,
+          "end_sec": 3.262,
+          "confidence": 0.364
+        },
+        {
+          "word": "reels",
+          "start_sec": 3.262,
+          "end_sec": 3.67,
+          "confidence": 0.364
+        },
+        {
+          "word": "here",
+          "start_sec": 3.67,
+          "end_sec": 3.915,
+          "confidence": 0.603
+        },
+        {
+          "word": "are",
+          "start_sec": 3.915,
+          "end_sec": 4.1,
+          "confidence": 0.603
+        },
+        {
+          "word": "three",
+          "start_sec": 4.1,
+          "end_sec": 4.406,
+          "confidence": 0.603
+        },
+        {
+          "word": "exports",
+          "start_sec": 4.406,
+          "end_sec": 4.836,
+          "confidence": 0.603
+        },
+        {
+          "word": "settings",
+          "start_sec": 4.836,
+          "end_sec": 5.327,
+          "confidence": 0.603
+        },
+        {
+          "word": "that",
+          "start_sec": 5.327,
+          "end_sec": 5.572,
+          "confidence": 0.603
+        },
+        {
+          "word": "double",
+          "start_sec": 5.572,
+          "end_sec": 5.94,
+          "confidence": 0.603
+        },
+        {
+          "word": "sharpness",
+          "start_sec": 5.94,
+          "end_sec": 6.493,
+          "confidence": 0.603
+        },
+        {
+          "word": "in",
+          "start_sec": 6.493,
+          "end_sec": 6.615,
+          "confidence": 0.603
+        },
+        {
+          "word": "one",
+          "start_sec": 6.615,
+          "end_sec": 6.8,
+          "confidence": 0.603
+        },
+        {
+          "word": "zero",
+          "start_sec": 6.8,
+          "end_sec": 7.045,
+          "confidence": 0.603
+        },
+        {
+          "word": "eight",
+          "start_sec": 7.045,
+          "end_sec": 7.352,
+          "confidence": 0.603
+        },
+        {
+          "word": "zero",
+          "start_sec": 7.352,
+          "end_sec": 7.597,
+          "confidence": 0.603
+        },
+        {
+          "word": "P.",
+          "start_sec": 7.597,
+          "end_sec": 7.72,
+          "confidence": 0.603
+        },
+        {
+          "word": "first",
+          "start_sec": 7.72,
+          "end_sec": 8.051,
+          "confidence": 0.59
+        },
+        {
+          "word": "switch",
+          "start_sec": 8.051,
+          "end_sec": 8.449,
+          "confidence": 0.59
+        },
+        {
+          "word": "your",
+          "start_sec": 8.449,
+          "end_sec": 8.714,
+          "confidence": 0.59
+        },
+        {
+          "word": "color",
+          "start_sec": 8.714,
+          "end_sec": 9.045,
+          "confidence": 0.59
+        },
+        {
+          "word": "space",
+          "start_sec": 9.045,
+          "end_sec": 9.377,
+          "confidence": 0.59
+        },
+        {
+          "word": "to",
+          "start_sec": 9.377,
+          "end_sec": 9.509,
+          "confidence": 0.59
+        },
+        {
+          "word": "wreck",
+          "start_sec": 9.509,
+          "end_sec": 9.841,
+          "confidence": 0.59
+        },
+        {
+          "word": "seven",
+          "start_sec": 9.841,
+          "end_sec": 10.172,
+          "confidence": 0.59
+        },
+        {
+          "word": "hundred",
+          "start_sec": 10.172,
+          "end_sec": 10.636,
+          "confidence": 0.59
+        },
+        {
+          "word": "and",
+          "start_sec": 10.636,
+          "end_sec": 10.835,
+          "confidence": 0.59
+        },
+        {
+          "word": "nine",
+          "start_sec": 10.835,
+          "end_sec": 11.1,
+          "confidence": 0.59
+        },
+        {
+          "word": "here",
+          "start_sec": 11.1,
+          "end_sec": 11.35,
+          "confidence": 0.653
+        },
+        {
+          "word": "is",
+          "start_sec": 11.35,
+          "end_sec": 11.475,
+          "confidence": 0.653
+        },
+        {
+          "word": "the",
+          "start_sec": 11.475,
+          "end_sec": 11.662,
+          "confidence": 0.653
+        },
+        {
+          "word": "real",
+          "start_sec": 11.662,
+          "end_sec": 11.912,
+          "confidence": 0.653
+        },
+        {
+          "word": "catch",
+          "start_sec": 11.912,
+          "end_sec": 12.224,
+          "confidence": 0.653
+        },
+        {
+          "word": "turning",
+          "start_sec": 12.224,
+          "end_sec": 12.661,
+          "confidence": 0.653
+        },
+        {
+          "word": "loudness",
+          "start_sec": 12.661,
+          "end_sec": 13.16,
+          "confidence": 0.653
+        },
+        {
+          "word": "normalization",
+          "start_sec": 13.16,
+          "end_sec": 13.972,
+          "confidence": 0.653
+        },
+        {
+          "word": "on",
+          "start_sec": 13.972,
+          "end_sec": 14.097,
+          "confidence": 0.653
+        },
+        {
+          "word": "prevents",
+          "start_sec": 14.097,
+          "end_sec": 14.596,
+          "confidence": 0.653
+        },
+        {
+          "word": "clipping",
+          "start_sec": 14.596,
+          "end_sec": 15.096,
+          "confidence": 0.653
+        },
+        {
+          "word": "distortion",
+          "start_sec": 15.096,
+          "end_sec": 15.72,
+          "confidence": 0.653
+        },
+        {
+          "word": "say",
+          "start_sec": 15.72,
+          "end_sec": 15.91,
+          "confidence": 0.619
+        },
+        {
+          "word": "this",
+          "start_sec": 15.91,
+          "end_sec": 16.163,
+          "confidence": 0.619
+        },
+        {
+          "word": "checklist",
+          "start_sec": 16.163,
+          "end_sec": 16.733,
+          "confidence": 0.619
+        },
+        {
+          "word": "before",
+          "start_sec": 16.733,
+          "end_sec": 17.113,
+          "confidence": 0.619
+        },
+        {
+          "word": "your",
+          "start_sec": 17.113,
+          "end_sec": 17.367,
+          "confidence": 0.619
+        },
+        {
+          "word": "next",
+          "start_sec": 17.367,
+          "end_sec": 17.62,
+          "confidence": 0.619
+        },
+        {
+          "word": "export",
+          "start_sec": 17.62,
+          "end_sec": 18.0,
+          "confidence": 0.619
+        }
+      ]
+    },
+    "prosody": {
+      "voiced_frame_ratio": 0.899,
+      "median_f0_hz": 189.8,
+      "pitch_std_semitones": 2.735,
+      "prosody_score": 88.8,
+      "expressiveness_label": "EXPRESSIVE",
+      "rhetorical_pauses": [
+        {
+          "start_sec": 9.475,
+          "end_sec": 9.925,
+          "duration_sec": 0.45,
+          "capcut_tc_in": "00:09:14",
+          "capcut_tc_out": "00:09:27",
+          "is_intro": false
+        }
+      ]
+    },
+    "cognitive_load": {
+      "mean_cli": 10.5,
+      "peak_cli": 35.0,
+      "overload_seconds": 0,
+      "max_words_on_screen": 0,
+      "mean_asr_ocr_sync": 1.0,
+      "windows_1s": [
+        {
+          "sec": 0,
+          "wpm": 210.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 10.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 1,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 2,
+          "wpm": 240.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 25.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 3,
+          "wpm": 240.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 25.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 4,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 5,
+          "wpm": 200.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 5.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 6,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 7,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 8,
+          "wpm": 240.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 25.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 9,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 10,
+          "wpm": 260.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 35.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 11,
+          "wpm": 220.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 15.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 12,
+          "wpm": 200.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 5.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 13,
+          "wpm": 140.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 14,
+          "wpm": 160.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 15,
+          "wpm": 160.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 16,
+          "wpm": 180.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 17,
+          "wpm": 120.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 18,
+          "wpm": 80.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 19,
+          "wpm": 22.2,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        },
+        {
+          "sec": 20,
+          "wpm": 0.0,
+          "words_on_screen": 0,
+          "new_ocr_wps": 0.0,
+          "asr_ocr_sync": 1.0,
+          "cli_score": 0.0,
+          "load_band": "OPTIMAL"
+        }
+      ]
+    },
+    "narrative": {
+      "cohort_status": "PASS",
+      "cohort_score": 100,
+      "inferred_3s_cohort_topics": [
+        "cap",
+        "cut",
+        "smart"
+      ],
+      "domain_token_count_0_5s": 9,
+      "hook_score": 62.0,
+      "hook_patterns_matched": [
+        "CONTRARIAN_STOP_NEVER"
+      ],
+      "throat_clearing_detected": false,
+      "escalation_score": 60.0,
+      "pivot_timestamps": [],
+      "open_loops": [
+        {
+          "loop_type": "CONTRARIAN_STOP_NEVER",
+          "trigger_phrase": "stop using",
+          "opened_at_sec": 0.0,
+          "capcut_tc_in": "00:00:00",
+          "resolved_at_sec": 20.2
+        }
+      ],
+      "premature_payoff_detected": false,
+      "share_triggers": [],
+      "save_triggers": [
+        "checklist",
+        "export",
+        "settings"
+      ]
+    }
+  },
+  "retention_risk_curve_1s": [
+    {
+      "sec": 0,
+      "capcut_tc": "00:00:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 1,
+      "capcut_tc": "00:01:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 2,
+      "capcut_tc": "00:02:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 3,
+      "capcut_tc": "00:03:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 4,
+      "capcut_tc": "00:04:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 5,
+      "capcut_tc": "00:05:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 6,
+      "capcut_tc": "00:06:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 7,
+      "capcut_tc": "00:07:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 8,
+      "capcut_tc": "00:08:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 9,
+      "capcut_tc": "00:09:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 10,
+      "capcut_tc": "00:10:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 11,
+      "capcut_tc": "00:11:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 12,
+      "capcut_tc": "00:12:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 13,
+      "capcut_tc": "00:13:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 14,
+      "capcut_tc": "00:14:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 15,
+      "capcut_tc": "00:15:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 16,
+      "capcut_tc": "00:16:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 17,
+      "capcut_tc": "00:17:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 18,
+      "capcut_tc": "00:18:00",
+      "risk_score": 34.0,
+      "dominant_factor": "mid_clip_dead_air"
+    },
+    {
+      "sec": 19,
+      "capcut_tc": "00:19:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    },
+    {
+      "sec": 20,
+      "capcut_tc": "00:20:00",
+      "risk_score": 12.0,
+      "dominant_factor": "nominal_flow"
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "AUDIO_TOO_QUIET",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Audio Mix Too Quiet for Mobile Feed",
+      "detail": "Integrated loudness is -18.2 LUFS (target -14.0 LUFS; warning < -17.5 LUFS). Quiet clips sound weak compared to neighboring videos on phone speakers.",
+      "start_sec": 0.0,
+      "end_sec": 20.701,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:20:21",
+      "capcut_action_recipe": "In CapCut: Select Main Clip -> Audio -> Basic -> check 'Loudness normalization' (targets ~-14 LUFS) and raise Voice Volume if needed.",
+      "metrics": {
+        "integrated_lufs": -18.2,
+        "target_lufs": -14.0
+      }
+    },
+    {
+      "code": "VOCAL_DROWNED_BY_BGM",
+      "layer": "layer1_hygiene",
+      "severity": "HIGH",
+      "title": "Background Music Masking Vocal Presence",
+      "detail": "Speech-band (300–3400 Hz) prominence is -0.8 dB (< +3.5 dB). Heavy bass or loud music beds muddy speech on phone speakers.",
+      "start_sec": 0.0,
+      "end_sec": 20.701,
+      "capcut_tc_in": "00:00:00",
+      "capcut_tc_out": "00:20:21",
+      "capcut_action_recipe": "In CapCut: Click Music Track -> lower Volume to -16 dB to -20 dB; on Main Voice Track -> enable 'Enhance voice' (30–40%).",
+      "metrics": {
+        "speech_to_bgm_snr_db": -0.75
+      }
+    },
+    {
+      "code": "MIDDLE_TENSION_SAG",
+      "layer": "layer3_cognitive",
+      "severity": "HIGH",
+      "title": "Middle Retention Sag (>9s Without Re-Hook)",
+      "detail": "13.1s stretch (00:03:15 to 00:16:16) lacks a narrative pivot ('but / step 2 / catch') or visual pattern interrupt.",
+      "start_sec": 3.5,
+      "end_sec": 16.56,
+      "capcut_tc_in": "00:03:15",
+      "capcut_tc_out": "00:16:16",
+      "capcut_action_recipe": "In CapCut: Add a pattern-interrupt B-roll overlay, punch-in zoom, or tighten exposition to hit your next tension pivot within 6–8 seconds.",
+      "metrics": {
+        "sag_duration_sec": 13.06
+      }
+    },
+    {
+      "code": "MID_CLIP_DEAD_AIR",
+      "layer": "layer2_sensory",
+      "severity": "HIGH",
+      "title": "Mid-Clip Audio Dead-Air Gap",
+      "detail": "Unfilled 0.85s silence gap (00:03:16 to 00:04:12) breaks momentum.",
+      "start_sec": 3.55,
+      "end_sec": 4.4,
+      "capcut_tc_in": "00:03:16",
+      "capcut_tc_out": "00:04:12",
+      "capcut_action_recipe": "In CapCut: Split at 00:03:16 (Ctrl+B) and 00:04:12 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words).",
+      "metrics": {
+        "dead_air_sec": 0.85
+      }
+    },
+    {
+      "code": "MID_CLIP_DEAD_AIR",
+      "layer": "layer2_sensory",
+      "severity": "HIGH",
+      "title": "Mid-Clip Audio Dead-Air Gap",
+      "detail": "Unfilled 0.93s silence gap (00:08:08 to 00:09:06) breaks momentum.",
+      "start_sec": 8.275,
+      "end_sec": 9.2,
+      "capcut_tc_in": "00:08:08",
+      "capcut_tc_out": "00:09:06",
+      "capcut_action_recipe": "In CapCut: Split at 00:08:08 (Ctrl+B) and 00:09:06 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words).",
+      "metrics": {
+        "dead_air_sec": 0.925
+      }
+    },
+    {
+      "code": "MID_CLIP_DEAD_AIR",
+      "layer": "layer2_sensory",
+      "severity": "HIGH",
+      "title": "Mid-Clip Audio Dead-Air Gap",
+      "detail": "Unfilled 0.80s silence gap (00:12:10 to 00:13:04) breaks momentum.",
+      "start_sec": 12.35,
+      "end_sec": 13.15,
+      "capcut_tc_in": "00:12:10",
+      "capcut_tc_out": "00:13:04",
+      "capcut_action_recipe": "In CapCut: Split at 00:12:10 (Ctrl+B) and 00:13:04 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words).",
+      "metrics": {
+        "dead_air_sec": 0.8
+      }
+    },
+    {
+      "code": "MID_CLIP_DEAD_AIR",
+      "layer": "layer2_sensory",
+      "severity": "HIGH",
+      "title": "Mid-Clip Audio Dead-Air Gap",
+      "detail": "Unfilled 0.40s silence gap (00:14:15 to 00:14:27) breaks momentum.",
+      "start_sec": 14.5,
+      "end_sec": 14.9,
+      "capcut_tc_in": "00:14:15",
+      "capcut_tc_out": "00:14:27",
+      "capcut_action_recipe": "In CapCut: Split at 00:14:15 (Ctrl+B) and 00:14:27 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words).",
+      "metrics": {
+        "dead_air_sec": 0.4
+      }
+    },
+    {
+      "code": "MID_CLIP_DEAD_AIR",
+      "layer": "layer2_sensory",
+      "severity": "HIGH",
+      "title": "Mid-Clip Audio Dead-Air Gap",
+      "detail": "Unfilled 0.78s silence gap (00:17:22 to 00:18:15) breaks momentum.",
+      "start_sec": 17.75,
+      "end_sec": 18.525,
+      "capcut_tc_in": "00:17:22",
+      "capcut_tc_out": "00:18:15",
+      "capcut_action_recipe": "In CapCut: Split at 00:17:22 (Ctrl+B) and 00:18:15 (Ctrl+B), delete the silent breath/gap (or run CapCut -> Audio -> Auto Cut / Remove Filler Words).",
+      "metrics": {
+        "dead_air_sec": 0.775
+      }
+    },
+    {
+      "code": "DRAMATIC_MICRO_PAUSE",
+      "layer": "layer3_cognitive",
+      "severity": "INFO",
+      "title": "Deliberate Rhetorical Micro-Pause Detected",
+      "detail": "0.45s pause at 00:09:14 follows a narrative pivot/inflection before the next claim (reclassified from dead-air defect).",
+      "start_sec": 9.475,
+      "end_sec": 9.925,
+      "capcut_tc_in": "00:09:14",
+      "capcut_tc_out": "00:09:27",
+      "capcut_action_recipe": "Keep this dramatic beat — do NOT auto-trim this pause in CapCut.",
+      "metrics": {
+        "duration_sec": 0.45,
+        "pitch_rise": true
+      }
+    }
+  ],
+  "runtime_telemetry": {
+    "wall_time_sec": 9.253,
+    "peak_rss_mb": 118.7
+  }
+}

@@ -1,0 +1,101 @@
+/* Claude / Anthropic Warm Editorial Studio Tokens (v1.0-alpha — 100% Offline) */
+
+:root {
+  /* Core Warm Editorial Palette */
+  --bg-canvas: #FAF9F5;
+  --bg-surface: #F3F1EC;
+  --bg-surface-strong: #EFE9DE;
+  --bg-recipe-box: #EFECE4;
+  --bg-elevated: #FFFFFF;
+  --surface-dark: #181715;
+  --surface-dark-elevated: #252320;
+
+  /* Hairlines & Subtle Elevation */
+  --border-subtle: #E6DFD8;
+  --border-strong: #D2C9BC;
+  --shadow-card: 0 1px 3px rgba(25, 25, 24, 0.05);
+  --focus-ring: 0 0 0 3px rgba(217, 119, 87, 0.22);
+
+  /* Editorial Ink Hierarchy */
+  --ink-primary: #191918;
+  --ink-body: #3D3D3A;
+  --ink-secondary: #625E57;
+  --ink-tertiary: #8A867C;
+  --on-dark: #FAF9F5;
+  --on-dark-soft: #A8A49C;
+
+  /* Brand & Semantic Status Tokens */
+  --accent-terracotta: #D97757;
+  --accent-terracotta-active: #C26142;
+  --accent-terracotta-soft: rgba(217, 119, 87, 0.14);
+  --status-pass: #3D7A5A;
+  --status-pass-bg: #E8F2EC;
+  --status-warn: #B8791F;
+  --status-warn-bg: #FBF1DF;
+  --status-fail: #B83A3A;
+  --status-fail-bg: #F9E9E9;
+
+  /* Offline Editorial Typography (Zero External CDNs) */
+  --font-serif: "Newsreader", "Cormorant Garamond", "Georgia", Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-body);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+.serif-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--ink-primary);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: none;
+  border-color: var(--accent-terracotta);
+  box-shadow: var(--focus-ring);
+}
+
+.mono-tc {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
